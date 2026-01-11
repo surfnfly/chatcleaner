@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  chatcleaner:
+    build: .
+    container_name: telegram-chat-cleaner
+    env_file:
+      - .env
+    volumes:
+      # Сохраняем сессию Telegram и результаты на хосте
+      - ./data:/data
+    stdin_open: true  # Для интерактивного ввода кода авторизации
+    tty: true
+    restart: "no"  # Не перезапускаем автоматически, так как это одноразовый скрипт

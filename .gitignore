@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+
+# Telegram session files
+*.session
+*.session-journal
+
+# Data directory
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Results
+inactive_users_*.txt
